@@ -41,18 +41,18 @@
 
 ## Как запустить
 
-\`\`\`bash
+```bash
 pip install -r requirements.txt
 python eda.py
-\`\`\`
+```
 
 ## Структура проекта
 
-\`\`\`
+```
 titanic-eda/
 ├── data/           # исходный датасет
 ├── images/         # сохранённые графики
 ├── eda.py          # основной скрипт
 ├── requirements.txt
 └── README.md
-\`\`\`
+```
